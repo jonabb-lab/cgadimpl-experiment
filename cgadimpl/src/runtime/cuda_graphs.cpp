@@ -2,7 +2,7 @@
 // In file: cgadimpl/src/runtime/cuda_graphs.cpp
 // ===================================================
 #include "ad/runtime/cuda_graphs.hpp"
-#include "ad/runtime/runtime.hpp" 
+//#include "ad/runtime/runtime.hpp" 
 #include "ad/ag_all.hpp"
 #include "tensor.hpp"
 #include <iostream>
@@ -35,6 +35,7 @@ CudaGraphRunner::~CudaGraphRunner() {
 void CudaGraphRunner::begin_capture() {
     if (is_capturing_) return;
     
+    // pointer to a CUDA stream in a way that is safely accessible across both C and C++ source files
     set_current_stream(reinterpret_cast<ag_cuda_stream_t>(stream_));
     OwnTensor::cuda::setCurrentStream(stream_);
     
@@ -44,7 +45,7 @@ void CudaGraphRunner::begin_capture() {
         return;
     }
     is_capturing_ = true;
-    std::cout << "✅ Capture started successfully" << std::endl;
+    std::cout << "Capture started successfully" << std::endl;
 }
 
 void CudaGraphRunner::end_capture() {

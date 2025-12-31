@@ -1,0 +1,10 @@
+cgadimpl_mem_before=515
+cgadimpl_peak_mem=660
+cgadimpl_elapsed=.378834422
+cgadimpl_avg_iter=0.000379537
+libtorch_mem_before=515
+libtorch_peak_mem=683
+libtorch_elapsed=.799358291
+libtorch_avg_iter=9.2674e-05
+cgadimpl_avg_bandwidth=0
+libtorch_avg_bandwidth=0

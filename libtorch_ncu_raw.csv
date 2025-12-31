@@ -1,0 +1,7 @@
+==PROF== Connected to process 5973 (/home/blubridge-038/libtorch/build/test_libtorch_mlp)
+CUDA is available! Training on GPU.
+==ERROR== ERR_NVGPUCTRPERM - The user does not have permission to access NVIDIA GPU Performance Counters on the target device 0. For instructions on enabling permissions and to get more information see https://developer.nvidia.com/ERR_NVGPUCTRPERM
+Backward pass benchmark completed.
+Time elapsed for 100 iterations: 0.113838 seconds.
+Average time per iteration: 0.00113838 seconds.
+==PROF== Disconnected from process 5973

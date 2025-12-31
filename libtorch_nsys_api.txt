@@ -1,0 +1,7 @@
+
+WARNING: Existing SQLite export found: /home/blubridge-038/Downloads/cgadimpl-experiment/libtorch_nsys.sqlite
+         File is older than input file: /home/blubridge-038/Downloads/cgadimpl-experiment/libtorch_nsys.nsys-rep
+         Use --force-export=true to update export file.
+
+usage: nsys stats [<args>] <input-file>
+Try 'nsys stats --help' for more information.

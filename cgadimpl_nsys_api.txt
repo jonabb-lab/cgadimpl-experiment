@@ -1,0 +1,27 @@
+
+NOTICE: Existing SQLite export found: /home/blubridge-038/Downloads/cgadimpl-experiment/cgadimpl_nsys.sqlite
+        It is assumed file was previously exported from: /home/blubridge-038/Downloads/cgadimpl-experiment/cgadimpl_nsys.nsys-rep
+        Consider using --force-export=true if needed.
+
+Processing [/home/blubridge-038/Downloads/cgadimpl-experiment/cgadimpl_nsys.sqlite] with [/opt/nvidia/nsight-systems/2025.3.2/host-linux-x64/reports/cuda_api_sum.py]... 
+
+ ** CUDA API Summary (cuda_api_sum):
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)    Med (ns)   Min (ns)  Max (ns)   StdDev (ns)           Name         
+ --------  ---------------  ---------  -----------  ---------  --------  ---------  -----------  ----------------------
+     21.0       13,773,435     10,752      1,281.0    1,089.0       793     30,184      1,035.7  cudaMemsetAsync       
+     20.2       13,269,884      3,685      3,601.1    1,578.0     1,374  2,655,830     58,790.4  cudaLaunchKernel      
+     16.1       10,599,534     15,677        676.1      390.0       265  3,780,226     30,188.9  cudaMallocAsync_v11020
+     15.4       10,114,925         10  1,011,492.5  387,521.0   148,090  4,135,534  1,337,238.3  cuLibraryLoadData     
+     13.8        9,034,766      6,720      1,344.5    1,207.0       999     28,566      1,002.9  cudaMemcpyAsync       
+     10.9        7,143,615     15,661        456.1      440.0       324     28,704        282.4  cudaFreeAsync_v11020  
+      1.3          841,185        104      8,088.3    3,022.5     2,634    168,881     25,274.7  cudaDeviceSynchronize 
+      0.6          408,784        105      3,893.2    3,863.0     3,364      4,292        170.2  cudaMemcpy            
+      0.2          153,028          4     38,257.0   40,149.5    26,055     46,674      9,790.1  cudaMalloc            
+      0.2          142,945      3,685         38.8       38.0        32        346         10.2  cuKernelGetName       
+      0.2          123,730         20      6,186.5      138.5       110     42,569     12,491.7  cudaFree              
+      0.1           42,392        440         96.3       66.5        36      2,791        145.5  cuGetProcAddress_v2   
+      0.0            5,778         14        412.7      253.5       160      2,421        582.3  cuLibraryGetKernel    
+      0.0              676          1        676.0      676.0       676        676          0.0  cuInit                
+      0.0              412          2        206.0      206.0        67        345        196.6  cuModuleGetLoadingMode
+
